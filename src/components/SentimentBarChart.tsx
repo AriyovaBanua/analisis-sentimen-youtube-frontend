@@ -22,7 +22,7 @@ export function SentimentBarChart({ stats }: SentimentBarChartProps) {
   return (
     <Card>
       <CardHeader className="pb-2">
-        <CardTitle className="text-base">Comment Counts</CardTitle>
+        <CardTitle className="text-base">Jumlah Komentar</CardTitle>
       </CardHeader>
       <CardContent>
         <ResponsiveContainer width="100%" height={260}>

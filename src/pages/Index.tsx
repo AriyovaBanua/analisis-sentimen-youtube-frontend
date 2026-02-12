@@ -42,13 +42,13 @@ const Index = () => {
       <section className="text-center space-y-3 pt-4">
         <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
           <BarChart3 className="h-4 w-4" />
-          YouTube Comment Analyzer
+          Indonesian YouTube Comment Analyzer
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">
-          Analyze Video Sentiments
+          Analisis Sentimen Komentar YouTube Bahasa Indonesia
         </h1>
         <p className="text-muted-foreground text-lg max-w-md mx-auto">
-          Paste a YouTube URL and get instant sentiment analysis of the comments with interactive charts.
+          Tempelkan URL YouTube dan dapatkan analisis sentimen komentar secara instan dengan grafik interaktif.
         </p>
       </section>
 

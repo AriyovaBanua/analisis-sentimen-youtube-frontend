@@ -22,7 +22,7 @@ export function SentimentPieChart({ stats }: SentimentPieChartProps) {
   return (
     <Card>
       <CardHeader className="pb-2">
-        <CardTitle className="text-base">Sentiment Distribution</CardTitle>
+        <CardTitle className="text-base">Distribusi Sentimen</CardTitle>
       </CardHeader>
       <CardContent>
         <ResponsiveContainer width="100%" height={260}>

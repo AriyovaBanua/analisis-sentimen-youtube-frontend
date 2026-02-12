@@ -72,7 +72,7 @@ export function URLForm({ onSubmit, loading }: URLFormProps) {
               className="h-12 w-32 text-base"
               disabled={loading}
             />
-            <p className="text-sm text-muted-foreground">1–1000 comments to analyze</p>
+            <p className="text-sm text-muted-foreground">1–1000 komentar untuk dianalisis</p>
           </div>
 
           <Button type="submit" size="lg" className="w-full h-12 text-base" disabled={loading}>
@@ -84,7 +84,7 @@ export function URLForm({ onSubmit, loading }: URLFormProps) {
             ) : (
               <>
                 <Search className="mr-2 h-5 w-5" />
-                Analyze Sentiments
+                Mulai Analisa Komentar
               </>
             )}
           </Button>

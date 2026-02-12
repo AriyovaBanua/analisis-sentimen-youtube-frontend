@@ -30,7 +30,7 @@ const Dashboard = () => {
           <ArrowLeft className="h-5 w-5" />
         </Button>
         <div>
-          <h1 className="text-xl font-bold">Analysis Results</h1>
+          <h1 className="text-xl font-bold">Hasil Analisis</h1>
           <p className="text-sm text-muted-foreground">
             Video: {analysis.videoId} · {analysis.totalComments} comments
           </p>
